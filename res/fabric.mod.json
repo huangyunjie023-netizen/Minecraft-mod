@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "mikania_hp",
+  "version": "2.2.0",
+  "name": "Mikania HP Display",
+  "description": "所有生物头顶显示血量；自己射出的弹射物命中后，左下角显示对手血量。纯客户端，Sodium 兼容，不依赖 Fabric API。",
+  "authors": [
+    "Kimi K3.1pro",
+    "DeepSeek-V4.1-Flash"
+  ],
+  "license": "MIT",
+  "environment": "client",
+  "depends": {
+    "fabricloader": ">=0.18.0"
+  },
+  "mixins": [
+    "mikania_hp.mixins.json"
+  ]
+}
